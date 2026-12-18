@@ -35,7 +35,7 @@ public class RegisterActivity extends AppCompatActivity {
         tvYaTienesCuenta.setOnClickListener(v -> finish());
 
         btnRegistrarme.setOnClickListener(v -> {
-           n String nombres = getTexto(etNombres);
+            String nombres = getTexto(etNombres);
             String correo = getTexto(etCorreo);
             String celular = getTexto(etCelular);
             String finca = getTexto(etFinca);
