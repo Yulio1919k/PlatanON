@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name" translatable="false">PlatanON</string>
+    <!-- Acceso -->
+    <string name="login_lema">Tu cultivo de plátano, siempre a la vista</string>
+    <string name="login_label_correo">Correo electrónico</string>
+    <string name="login_label_contrasena">Contraseña</string>
+    <string name="login_hint_correo">nombre@correo.com</string>
+    <string name="login_olvide">¿Olvidaste tu contraseña?</string>
+    <string name="login_iniciar">Iniciar sesión</string>
+    <string name="login_crear_cuenta">Crear cuenta</string>
+    <string name="login_nota_simulados">Los datos de los sensores son simulados.</string>
+    <string name="login_error_correo_vacio">Escribe tu correo electrónico</string>
+    <string name="login_error_correo_invalido">Escribe un correo válido, por ejemplo nombre@correo.com</string>
+    <string name="login_error_contrasena_vacia">Escribe tu contraseña</string>
+    <string name="login_error_credenciales">Correo o contraseña incorrectos</string>
+    <string name="login_proximamente">Esta pantalla llega en la siguiente entrega</string>
+
+    <!-- Panel principal (provisional) -->
+    <string name="panel_titulo">Panel principal</string>
+    <string name="panel_saludo">Sesión iniciada como %1$s</string>
+    <string name="panel_cerrar_sesion">Cerrar sesión</string>
+</resources>

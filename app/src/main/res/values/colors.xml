@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde_hoja">#1F5A3A</color>
+    <color name="verde_follaje">#2E7D4F</color>
+    <color name="verde_claro_bg">#E8F0EB</color>
+    <color name="amarillo_platano">#F5B800</color>
+    <color name="amarillo_alerta_bg">#FEF6DC</color>
+    <color name="azul_agua">#2578B5</color>
+    <color name="naranja_suelo">#D9631E</color>
+    <color name="rojo_alerta">#B42318</color>
+
+    <color name="fondo_app">#F5F8F3</color>
+    <color name="fondo">#F5F8F3</color>
+    <color name="texto_principal">#16251C</color>
+    <color name="texto">#16251C</color>
+    <color name="texto_secundario">#526358</color>
+    <color name="texto_suave">#526358</color>
+    <color name="borde_gris">#D0D8D3</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gris_barra">#E3E8E5</color>
+</resources>

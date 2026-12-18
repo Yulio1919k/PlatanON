@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PlatanON" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde_hoja</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/verde_follaje</item>
+        <item name="colorError">@color/rojo_alerta</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.PlatanON" parent="Base.Theme.PlatanON" />
+</resources>
